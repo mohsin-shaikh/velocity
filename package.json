@@ -1,0 +1,48 @@
+{
+  "name": "velocity-performance-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "bun@1.4.5-canary.1",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "lint": "biome lint .",
+    "fmt": "bun scripts/format.ts",
+    "check": "tsc --noEmit",
+    "test": "bun test ./tests/unit",
+    "build": "vite build && bun scripts/budget.ts",
+    "build:react": "RENDERER=react-dom vite build --outDir dist-react && bun scripts/budget.ts dist-react",
+    "preview": "vite preview --host 127.0.0.1",
+    "test:e2e": "playwright test",
+    "measure": "bun scripts/measure.ts",
+    "react-doctor": "react-doctor",
+    "doctor": "react-doctor . --yes --no-supply-chain"
+  },
+  "dependencies": {
+    "@stylexjs/stylex": "0.19.2",
+    "@tanstack/react-query": "5.108.2",
+    "@tanstack/react-router": "1.170.46",
+    "@tanstack/redact": "0.3.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "web-vitals": "6.2.3"
+  },
+  "devDependencies": {
+    "@babel/core": "8.1.4",
+    "@biomejs/biome": "2.6.9",
+    "@playwright/test": "1.65.1",
+    "@rolldown/plugin-babel": "0.3.2",
+    "@stylexjs/unplugin": "0.19.2",
+    "@tanstack/router-plugin": "1.169.0",
+    "@types/babel__core": "7.20.5",
+    "@types/bun": "1.4.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "babel-plugin-react-compiler": "1.0.0",
+    "react-doctor": "0.9.23",
+    "typescript": "7.0.2",
+    "vite": "8.3.8"
+  }
+}

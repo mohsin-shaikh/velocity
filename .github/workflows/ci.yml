@@ -1,0 +1,30 @@
+name: Verify
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node scripts/bootstrap-bun.mjs
+      - run: echo "$PWD/.tools/node_modules/@oven/bun-linux-x64/bin" >> "$GITHUB_PATH"
+      - run: bun ci
+      - run: bun lint
+      - run: bun fmt --check
+      - run: bun check
+      - run: bun test
+      - run: bun run build
+      - run: bun run build:react
+      - run: bunx playwright install --with-deps chromium
+      - run: bun run test:e2e
+      - run: BUILD_DIR=dist-react bun run test:e2e
+      - run: bun run doctor
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verification
+          path: |
+            artifacts/
+            test-results/

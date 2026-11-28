@@ -1,0 +1,740 @@
+{
+  "sourceFingerprint": "844a1d909a41fb8497ba2ef3f7debdcf4d99afc64fa2f93c3ad91d1887bfdbe1",
+  "browser": "158.0.8127.37",
+  "runs": 9,
+  "conditions": "Desktop Chrome, 1440x1000, 4x CPU slowdown, 40 ms network latency, 1.6 MB/s download; fresh context per cold sample; 10,000 projects, 24 visible rows. Input event to next animation frame is a lab proxy, not field INP. Sequential renderer batches can contain thermal/order noise.",
+  "decision": "Redact",
+  "results": [
+    {
+      "renderer": "Redact",
+      "budget": {
+        "directory": "dist",
+        "compression": "brotli",
+        "limits": {
+          "coldJsBytes": 150000,
+          "routeJsBytes": 50000,
+          "cssBytes": 20000
+        },
+        "routes": [
+          {
+            "route": "/",
+            "coldJsBytes": 69977,
+            "routeJsBytes": 7162,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/index-CZLX11Ku.js",
+                "assets/memo-D-y76gnB.js",
+                "assets/preload-helper-zj1MvX4B.js",
+                "assets/projects-CujcvNQ1.js",
+                "assets/queries-B9V10vWj.js",
+                "assets/routes-m_kF5mAw.js",
+                "assets/styles-D0iNp7sd.js",
+                "assets/useSuspenseQuery-BWB8O6aK.js",
+                "assets/vitals-Bg_0Nory.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          },
+          {
+            "route": "/activity",
+            "coldJsBytes": 66167,
+            "routeJsBytes": 3352,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/ActivityFeed-ocImb-Ba.js",
+                "assets/activity-BR5wAnWv.js",
+                "assets/index-CZLX11Ku.js",
+                "assets/memo-D-y76gnB.js",
+                "assets/preload-helper-zj1MvX4B.js",
+                "assets/projects-CujcvNQ1.js",
+                "assets/queries-B9V10vWj.js",
+                "assets/styles-D0iNp7sd.js",
+                "assets/useSuspenseQuery-BWB8O6aK.js",
+                "assets/vitals-Bg_0Nory.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          },
+          {
+            "route": "/about",
+            "coldJsBytes": 63390,
+            "routeJsBytes": 575,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/about-DdrjU1q-.js",
+                "assets/index-CZLX11Ku.js",
+                "assets/memo-D-y76gnB.js",
+                "assets/preload-helper-zj1MvX4B.js",
+                "assets/projects-CujcvNQ1.js",
+                "assets/queries-B9V10vWj.js",
+                "assets/styles-D0iNp7sd.js",
+                "assets/vitals-Bg_0Nory.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          },
+          {
+            "route": "/projects/$projectId",
+            "coldJsBytes": 67225,
+            "routeJsBytes": 4410,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/ActivityFeed-ocImb-Ba.js",
+                "assets/index-CZLX11Ku.js",
+                "assets/memo-D-y76gnB.js",
+                "assets/preload-helper-zj1MvX4B.js",
+                "assets/projects-CujcvNQ1.js",
+                "assets/projects._projectId-DjHYpVYz.js",
+                "assets/queries-B9V10vWj.js",
+                "assets/styles-D0iNp7sd.js",
+                "assets/useSuspenseQuery-BWB8O6aK.js",
+                "assets/vitals-Bg_0Nory.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          }
+        ]
+      },
+      "coldRoutes": [
+        {
+          "route": "/",
+          "jsBytes": 65202,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-CZLX11Ku.js",
+            "assets/styles-D0iNp7sd.js",
+            "assets/memo-D-y76gnB.js",
+            "assets/preload-helper-zj1MvX4B.js",
+            "assets/projects-CujcvNQ1.js",
+            "assets/queries-B9V10vWj.js",
+            "assets/routes-m_kF5mAw.js",
+            "assets/useSuspenseQuery-BWB8O6aK.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        },
+        {
+          "route": "/activity",
+          "jsBytes": 61392,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-CZLX11Ku.js",
+            "assets/styles-D0iNp7sd.js",
+            "assets/memo-D-y76gnB.js",
+            "assets/preload-helper-zj1MvX4B.js",
+            "assets/projects-CujcvNQ1.js",
+            "assets/queries-B9V10vWj.js",
+            "assets/activity-BR5wAnWv.js",
+            "assets/ActivityFeed-ocImb-Ba.js",
+            "assets/useSuspenseQuery-BWB8O6aK.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        },
+        {
+          "route": "/about",
+          "jsBytes": 58615,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-CZLX11Ku.js",
+            "assets/styles-D0iNp7sd.js",
+            "assets/memo-D-y76gnB.js",
+            "assets/preload-helper-zj1MvX4B.js",
+            "assets/projects-CujcvNQ1.js",
+            "assets/queries-B9V10vWj.js",
+            "assets/about-DdrjU1q-.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        },
+        {
+          "route": "/projects/project-1",
+          "jsBytes": 62450,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-CZLX11Ku.js",
+            "assets/styles-D0iNp7sd.js",
+            "assets/memo-D-y76gnB.js",
+            "assets/preload-helper-zj1MvX4B.js",
+            "assets/projects-CujcvNQ1.js",
+            "assets/queries-B9V10vWj.js",
+            "assets/projects._projectId-DjHYpVYz.js",
+            "assets/useSuspenseQuery-BWB8O6aK.js",
+            "assets/ActivityFeed-ocImb-Ba.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "coldUsableMs": 471.5,
+          "cachedNavigationMs": 19.900000005960464,
+          "inputFrameMs": [
+            23.399999976158142,
+            35.400000005960464,
+            14.900000005960464,
+            15.700000017881393,
+            16.5,
+            14.5,
+            14.699999988079071,
+            16.099999994039536,
+            13.400000005960464,
+            14.799999982118607,
+            15.400000005960464,
+            14,
+            14.300000011920929
+          ],
+          "lcpMs": 528,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 352.2000000178814,
+          "cachedNavigationMs": 24.5,
+          "inputFrameMs": [
+            27.200000017881393,
+            29.099999994039536,
+            16,
+            13,
+            12.600000023841858,
+            12.599999994039536,
+            11.199999988079071,
+            12.900000005960464,
+            12.5,
+            11.200000017881393,
+            12.5,
+            13.5,
+            14
+          ],
+          "lcpMs": 484,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 364.5,
+          "cachedNavigationMs": 21.599999994039536,
+          "inputFrameMs": [
+            28.099999994039536,
+            30.099999994039536,
+            16.400000005960464,
+            14.400000005960464,
+            14.700000017881393,
+            15.400000005960464,
+            14.200000017881393,
+            14.099999994039536,
+            14.5,
+            14.799999982118607,
+            14.599999994039536,
+            14.300000011920929,
+            14.299999982118607
+          ],
+          "lcpMs": 508,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 356,
+          "cachedNavigationMs": 20.899999976158142,
+          "inputFrameMs": [
+            22.599999994039536,
+            27.30000001192093,
+            15.599999994039536,
+            13.600000023841858,
+            14.5,
+            16.400000005960464,
+            12.400000005960464,
+            12.599999994039536,
+            17.200000017881393,
+            13.399999976158142,
+            11.600000023841858,
+            10.700000017881393,
+            10.299999982118607
+          ],
+          "lcpMs": 484,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 333,
+          "cachedNavigationMs": 20.5,
+          "inputFrameMs": [
+            25,
+            27.900000005960464,
+            14.699999988079071,
+            13,
+            13.099999994039536,
+            13.799999982118607,
+            12.299999982118607,
+            11.199999988079071,
+            13,
+            11,
+            10.400000005960464,
+            16,
+            13.099999994039536
+          ],
+          "lcpMs": 456,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 350.90000000596046,
+          "cachedNavigationMs": 22.599999994039536,
+          "inputFrameMs": [
+            24.099999994039536,
+            31.30000001192093,
+            12.399999976158142,
+            14.099999994039536,
+            15,
+            10.5,
+            10.900000005960464,
+            11.399999976158142,
+            10.700000017881393,
+            10.400000005960464,
+            13.899999976158142,
+            10.5,
+            12.799999982118607
+          ],
+          "lcpMs": 488,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 336.30000001192093,
+          "cachedNavigationMs": 21.5,
+          "inputFrameMs": [
+            22.5,
+            25.799999982118607,
+            12.599999994039536,
+            11.400000005960464,
+            11.400000005960464,
+            11.5,
+            12,
+            11.900000005960464,
+            11,
+            11.099999994039536,
+            12.900000005960464,
+            16,
+            13.799999982118607
+          ],
+          "lcpMs": 456,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 370.40000000596046,
+          "cachedNavigationMs": 22.900000005960464,
+          "inputFrameMs": [
+            27.400000005960464,
+            29.100000023841858,
+            14.400000005960464,
+            14.099999994039536,
+            14.900000005960464,
+            14.200000017881393,
+            12.800000011920929,
+            14.5,
+            13.200000017881393,
+            11.300000011920929,
+            11.900000005960464,
+            12.400000005960464,
+            13.5
+          ],
+          "lcpMs": 524,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 350.2000000178814,
+          "cachedNavigationMs": 20.900000005960464,
+          "inputFrameMs": [
+            23.600000023841858,
+            26.19999998807907,
+            14.800000011920929,
+            12.099999994039536,
+            11.199999988079071,
+            12,
+            13.900000005960464,
+            11.600000023841858,
+            11.099999994039536,
+            12.799999982118607,
+            11.199999988079071,
+            12.199999988079071,
+            11
+          ],
+          "lcpMs": 500,
+          "cls": 0
+        }
+      ],
+      "summary": {
+        "medianColdUsableMs": 352.2000000178814,
+        "p75ColdUsableMs": 364.5,
+        "p75CachedNavigationMs": 22.599999994039536,
+        "p75InputFrameMs": 15.400000005960464,
+        "p75LcpMs": 508,
+        "maxCls": 0
+      }
+    },
+    {
+      "renderer": "React DOM",
+      "budget": {
+        "directory": "dist-react",
+        "compression": "brotli",
+        "limits": {
+          "coldJsBytes": 150000,
+          "routeJsBytes": 50000,
+          "cssBytes": 20000
+        },
+        "routes": [
+          {
+            "route": "/",
+            "coldJsBytes": 107560,
+            "routeJsBytes": 7151,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/index-BXSm25Wo.js",
+                "assets/routes-DltoHlyr.js",
+                "assets/styles-BReLdUxk.js",
+                "assets/useSuspenseQuery-09_0m7fw.js",
+                "assets/vitals-CZRge2Am.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          },
+          {
+            "route": "/activity",
+            "coldJsBytes": 103752,
+            "routeJsBytes": 3343,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/ActivityFeed-BQsWeY-x.js",
+                "assets/activity-B1IaBnIN.js",
+                "assets/index-BXSm25Wo.js",
+                "assets/styles-BReLdUxk.js",
+                "assets/useSuspenseQuery-09_0m7fw.js",
+                "assets/vitals-CZRge2Am.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          },
+          {
+            "route": "/about",
+            "coldJsBytes": 101007,
+            "routeJsBytes": 598,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/about-C9bGvnOv.js",
+                "assets/index-BXSm25Wo.js",
+                "assets/styles-BReLdUxk.js",
+                "assets/vitals-CZRge2Am.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          },
+          {
+            "route": "/projects/$projectId",
+            "coldJsBytes": 104822,
+            "routeJsBytes": 4413,
+            "cssBytes": 3443,
+            "files": {
+              "js": [
+                "assets/ActivityFeed-BQsWeY-x.js",
+                "assets/index-BXSm25Wo.js",
+                "assets/projects._projectId-BqX5i05F.js",
+                "assets/styles-BReLdUxk.js",
+                "assets/useSuspenseQuery-09_0m7fw.js",
+                "assets/vitals-CZRge2Am.js"
+              ],
+              "css": [
+                "assets/index-Cg3v7v8g.css"
+              ]
+            },
+            "pass": true
+          }
+        ]
+      },
+      "coldRoutes": [
+        {
+          "route": "/",
+          "jsBytes": 102785,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-BXSm25Wo.js",
+            "assets/styles-BReLdUxk.js",
+            "assets/routes-DltoHlyr.js",
+            "assets/useSuspenseQuery-09_0m7fw.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        },
+        {
+          "route": "/activity",
+          "jsBytes": 98977,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-BXSm25Wo.js",
+            "assets/styles-BReLdUxk.js",
+            "assets/activity-B1IaBnIN.js",
+            "assets/ActivityFeed-BQsWeY-x.js",
+            "assets/useSuspenseQuery-09_0m7fw.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        },
+        {
+          "route": "/about",
+          "jsBytes": 101007,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-BXSm25Wo.js",
+            "assets/styles-BReLdUxk.js",
+            "assets/about-C9bGvnOv.js",
+            "assets/vitals-CZRge2Am.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        },
+        {
+          "route": "/projects/project-1",
+          "jsBytes": 100047,
+          "cssBytes": 3443,
+          "js": [
+            "assets/index-BXSm25Wo.js",
+            "assets/styles-BReLdUxk.js",
+            "assets/projects._projectId-BqX5i05F.js",
+            "assets/useSuspenseQuery-09_0m7fw.js",
+            "assets/ActivityFeed-BQsWeY-x.js"
+          ],
+          "css": [
+            "assets/index-Cg3v7v8g.css"
+          ]
+        }
+      ],
+      "samples": [
+        {
+          "coldUsableMs": 529.5999999940395,
+          "cachedNavigationMs": 15.800000011920929,
+          "inputFrameMs": [
+            23.900000005960464,
+            22.80000001192093,
+            14.5,
+            10.900000005960464,
+            10.700000017881393,
+            13.199999988079071,
+            13.299999982118607,
+            11.199999988079071,
+            12.900000005960464,
+            9.800000011920929,
+            10.699999988079071,
+            11,
+            12
+          ],
+          "lcpMs": 656,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 446.90000000596046,
+          "cachedNavigationMs": 8,
+          "inputFrameMs": [
+            26.5,
+            27.099999994039536,
+            13.299999982118607,
+            14.299999982118607,
+            12.699999988079071,
+            14.5,
+            12.800000011920929,
+            13.300000011920929,
+            12.200000017881393,
+            10.799999982118607,
+            12.099999994039536,
+            11.200000017881393,
+            11.899999976158142
+          ],
+          "lcpMs": 576,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 471.59999999403954,
+          "cachedNavigationMs": 8.700000017881393,
+          "inputFrameMs": [
+            26.900000005960464,
+            23.099999994039536,
+            12.099999994039536,
+            11,
+            10,
+            11.100000023841858,
+            10.799999982118607,
+            10.5,
+            9.5,
+            8.700000017881393,
+            9.699999988079071,
+            10.700000017881393,
+            12.599999994039536
+          ],
+          "lcpMs": 620,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 446.40000000596046,
+          "cachedNavigationMs": 11.599999994039536,
+          "inputFrameMs": [
+            25.599999994039536,
+            22.69999998807907,
+            10.700000017881393,
+            10.800000011920929,
+            11.099999994039536,
+            12.099999994039536,
+            10.599999994039536,
+            11.400000005960464,
+            13.099999994039536,
+            11.400000005960464,
+            12.599999994039536,
+            11.5,
+            13.699999988079071
+          ],
+          "lcpMs": 576,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 466.80000001192093,
+          "cachedNavigationMs": 9.299999982118607,
+          "inputFrameMs": [
+            23.700000017881393,
+            24,
+            11.400000005960464,
+            10.800000011920929,
+            10.300000011920929,
+            13.799999982118607,
+            11.300000011920929,
+            10.699999988079071,
+            9.099999994039536,
+            8.799999982118607,
+            9.200000017881393,
+            10.900000005960464,
+            12
+          ],
+          "lcpMs": 600,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 445.30000001192093,
+          "cachedNavigationMs": 8.099999994039536,
+          "inputFrameMs": [
+            23.400000005960464,
+            21.700000017881393,
+            10.299999982118607,
+            13,
+            12.300000011920929,
+            12.199999988079071,
+            9.5,
+            10,
+            8.799999982118607,
+            8.699999988079071,
+            11.5,
+            13.900000005960464,
+            14.099999994039536
+          ],
+          "lcpMs": 572,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 473.5,
+          "cachedNavigationMs": 9.700000017881393,
+          "inputFrameMs": [
+            27.19999998807907,
+            26.099999994039536,
+            12.800000011920929,
+            15.100000023841858,
+            12.099999994039536,
+            12.800000011920929,
+            11.400000005960464,
+            9.5,
+            11.200000017881393,
+            9.699999988079071,
+            10.299999982118607,
+            10,
+            11.5
+          ],
+          "lcpMs": 608,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 440.30000001192093,
+          "cachedNavigationMs": 7.4000000059604645,
+          "inputFrameMs": [
+            24.299999982118607,
+            23.400000005960464,
+            11,
+            9.700000017881393,
+            11.400000005960464,
+            12,
+            9.900000005960464,
+            9.599999994039536,
+            8.199999988079071,
+            8.699999988079071,
+            9.099999994039536,
+            8.800000011920929,
+            9.400000005960464
+          ],
+          "lcpMs": 568,
+          "cls": 0
+        },
+        {
+          "coldUsableMs": 437.09999999403954,
+          "cachedNavigationMs": 8.5,
+          "inputFrameMs": [
+            24.599999994039536,
+            25.600000023841858,
+            12.299999982118607,
+            13.400000005960464,
+            12.199999988079071,
+            13.5,
+            12.200000017881393,
+            12.700000017881393,
+            11.800000011920929,
+            11.5,
+            14.199999988079071,
+            12.400000005960464,
+            13.599999994039536
+          ],
+          "lcpMs": 564,
+          "cls": 0
+        }
+      ],
+      "summary": {
+        "medianColdUsableMs": 446.90000000596046,
+        "p75ColdUsableMs": 471.59999999403954,
+        "p75CachedNavigationMs": 9.700000017881393,
+        "p75InputFrameMs": 13.400000005960464,
+        "p75LcpMs": 608,
+        "maxCls": 0
+      }
+    }
+  ]
+}

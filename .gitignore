@@ -1,0 +1,10 @@
+node_modules/
+.tools/
+dist/
+dist-react/
+test-results/
+playwright-report/
+artifacts/*.json.gz
+artifacts/*.zip
+.sites-runtime/
+.DS_Store

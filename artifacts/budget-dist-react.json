@@ -1,0 +1,88 @@
+{
+  "directory": "dist-react",
+  "compression": "brotli",
+  "limits": {
+    "coldJsBytes": 150000,
+    "routeJsBytes": 50000,
+    "cssBytes": 20000
+  },
+  "routes": [
+    {
+      "route": "/",
+      "coldJsBytes": 107560,
+      "routeJsBytes": 7151,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/index-BXSm25Wo.js",
+          "assets/routes-DltoHlyr.js",
+          "assets/styles-BReLdUxk.js",
+          "assets/useSuspenseQuery-09_0m7fw.js",
+          "assets/vitals-CZRge2Am.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "route": "/activity",
+      "coldJsBytes": 103752,
+      "routeJsBytes": 3343,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/ActivityFeed-BQsWeY-x.js",
+          "assets/activity-B1IaBnIN.js",
+          "assets/index-BXSm25Wo.js",
+          "assets/styles-BReLdUxk.js",
+          "assets/useSuspenseQuery-09_0m7fw.js",
+          "assets/vitals-CZRge2Am.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "route": "/about",
+      "coldJsBytes": 101007,
+      "routeJsBytes": 598,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/about-C9bGvnOv.js",
+          "assets/index-BXSm25Wo.js",
+          "assets/styles-BReLdUxk.js",
+          "assets/vitals-CZRge2Am.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "route": "/projects/$projectId",
+      "coldJsBytes": 104822,
+      "routeJsBytes": 4413,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/ActivityFeed-BQsWeY-x.js",
+          "assets/index-BXSm25Wo.js",
+          "assets/projects._projectId-BqX5i05F.js",
+          "assets/styles-BReLdUxk.js",
+          "assets/useSuspenseQuery-09_0m7fw.js",
+          "assets/vitals-CZRge2Am.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "directory": "dist",
+  "compression": "brotli",
+  "limits": {
+    "coldJsBytes": 150000,
+    "routeJsBytes": 50000,
+    "cssBytes": 20000
+  },
+  "routes": [
+    {
+      "route": "/",
+      "coldJsBytes": 69977,
+      "routeJsBytes": 7162,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/index-CZLX11Ku.js",
+          "assets/memo-D-y76gnB.js",
+          "assets/preload-helper-zj1MvX4B.js",
+          "assets/projects-CujcvNQ1.js",
+          "assets/queries-B9V10vWj.js",
+          "assets/routes-m_kF5mAw.js",
+          "assets/styles-D0iNp7sd.js",
+          "assets/useSuspenseQuery-BWB8O6aK.js",
+          "assets/vitals-Bg_0Nory.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "route": "/activity",
+      "coldJsBytes": 66167,
+      "routeJsBytes": 3352,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/ActivityFeed-ocImb-Ba.js",
+          "assets/activity-BR5wAnWv.js",
+          "assets/index-CZLX11Ku.js",
+          "assets/memo-D-y76gnB.js",
+          "assets/preload-helper-zj1MvX4B.js",
+          "assets/projects-CujcvNQ1.js",
+          "assets/queries-B9V10vWj.js",
+          "assets/styles-D0iNp7sd.js",
+          "assets/useSuspenseQuery-BWB8O6aK.js",
+          "assets/vitals-Bg_0Nory.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "route": "/about",
+      "coldJsBytes": 63390,
+      "routeJsBytes": 575,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/about-DdrjU1q-.js",
+          "assets/index-CZLX11Ku.js",
+          "assets/memo-D-y76gnB.js",
+          "assets/preload-helper-zj1MvX4B.js",
+          "assets/projects-CujcvNQ1.js",
+          "assets/queries-B9V10vWj.js",
+          "assets/styles-D0iNp7sd.js",
+          "assets/vitals-Bg_0Nory.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    },
+    {
+      "route": "/projects/$projectId",
+      "coldJsBytes": 67225,
+      "routeJsBytes": 4410,
+      "cssBytes": 3443,
+      "files": {
+        "js": [
+          "assets/ActivityFeed-ocImb-Ba.js",
+          "assets/index-CZLX11Ku.js",
+          "assets/memo-D-y76gnB.js",
+          "assets/preload-helper-zj1MvX4B.js",
+          "assets/projects-CujcvNQ1.js",
+          "assets/projects._projectId-DjHYpVYz.js",
+          "assets/queries-B9V10vWj.js",
+          "assets/styles-D0iNp7sd.js",
+          "assets/useSuspenseQuery-BWB8O6aK.js",
+          "assets/vitals-Bg_0Nory.js"
+        ],
+        "css": [
+          "assets/index-Cg3v7v8g.css"
+        ]
+      },
+      "pass": true
+    }
+  ]
+}
